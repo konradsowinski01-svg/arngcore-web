@@ -119,10 +119,10 @@ def seo_head(
 
     kw = keywords or (
         "ARNGCOR, aplikacja mobilność, rozciąganie, joga, wyzwanie mostek, "
-        "wyzwanie szpagat, aplikacja iOS, SovinSky Studio"
+        "wyzwanie szpagat, aplikacja iOS, aplikacja Android, SovinSky Studio"
         if locale == "pl"
         else "ARNGCOR, mobility app, stretching, yoga, wheel challenge, "
-        "front split challenge, iOS app, SovinSky Studio"
+        "front split challenge, iOS app, Android app, SovinSky Studio"
     )
 
     fonts = ""
@@ -180,7 +180,7 @@ def home_json_ld(
         "@id": f"{BASE_URL}/#app",
         "name": SITE_NAME,
         "applicationCategory": "HealthApplication",
-        "operatingSystem": "iOS",
+        "operatingSystem": "iOS, Android",
         "description": description,
         "url": store_url or BASE_URL,
         "image": app_image,

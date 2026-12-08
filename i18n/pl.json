@@ -4,7 +4,7 @@
   "meta": {
     "home": {
       "title": "ARNGCOR - aplikacja mobilna do mobilności, rozciągania i wyzwań Mostek oraz Szpagat",
-      "description": "ARNGCOR to aplikacja mobilna na iOS do codziennej praktyki ruchowej. Sesje wideo, rangi praktyki i XP, dashboard postępu oraz wyzwania Mostek i Szpagat.",
+      "description": "ARNGCOR to aplikacja mobilna na iOS i Androida do codziennej praktyki ruchowej. Sesje wideo, rangi praktyki i XP, dashboard postępu oraz wyzwania Mostek i Szpagat.",
       "og_title": "ARNGCOR - aplikacja mobilna do mobilności i rozciągania",
       "og_description": "Codzienna praktyka ruchowa, rangi i XP, sesje wideo oraz wyzwania Mostek i Szpagat. Aplikacja ARNGCOR na iOS - dostępna w App Store.",
       "twitter_description": "Codzienna praktyka, rangi praktyki, sesje wideo oraz wyzwania Mostek i Szpagat."
@@ -43,14 +43,16 @@
     "copyright": "© SovinSky Studio"
   },
   "home": {
-    "hero_eyebrow": "Aplikacja mobilna · iOS · App Store",
+    "hero_eyebrow": "Aplikacja dostępna",
     "hero_title_gradient": "Mobilność",
     "hero_title_mid": ", która",
     "hero_title_line2": "pasuje do Twojego dnia",
     "hero_lead": "Przemyślana aplikacja mobilna, która łączy codzienną praktykę ruchową z podejściem inspirowanym jogą i fizjoterapią. Sesje wideo z katalogów opracowanych ze specjalistami, plan dopasowany do Ciebie, rangi praktyki i wyzwania, które realnie budują elastyczność - krok po kroku.",
     "cta_app_store": "Pobierz w App Store",
+    "cta_play_store": "Pobierz w Google Play",
     "cta_about": "Poznaj ARNGCOR",
     "app_store_url": "https://apps.apple.com/pl/app/arngcor/id6772146674?l=pl",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.arngcore.app&hl=pl",
     "phone_aria": "Telefon z ekranem aplikacji ARNGCOR",
     "hero_image": "/images/app-home.png",
     "trust": [
@@ -174,7 +176,7 @@
       {
         "title": "Aplikacja ARNGCOR",
         "paragraphs": [
-          "Mobilna aplikacja na iOS (w przygotowaniu także na Android) z treningami wideo, rangami praktyki i XP, programami wyzwań (Mostek, Szpagat), sekwencjami ulgi w bólu oraz opcjonalną subskrypcją Premium w Apple App Store. Po czterech darmowych sesjach codziennej praktyki możesz kontynuować z Premium; wyzwania Mostek i Szpagat dostępne są jako zakupy dożywotnie.",
+          "Mobilna aplikacja na iOS i Androida z treningami wideo, rangami praktyki i XP, programami wyzwań (Mostek, Szpagat), sekwencjami ulgi w bólu oraz opcjonalną subskrypcją Premium w App Store i Google Play. Po czterech darmowych sesjach codziennej praktyki możesz kontynuować z Premium; wyzwania Mostek i Szpagat dostępne są jako zakupy dożywotnie.",
           "Codzienna sesja powstaje z rozbudowanych katalogów ćwiczeń stworzonych przy współpracy z fizjoterapeutami, trenerami personalnymi i joginkami. Aplikacja dopasowuje ją do Twojego celu, poziomu elastyczności i aktywności. Opcjonalnie możesz synchronizować wagę, wzrost i datę urodzenia z Apple Zdrowie.",
           "Aplikacja nie zastępuje porady medycznej. Przed ćwiczeniami, w razie wątpliwości zdrowotnych, skonsultuj się ze specjalistą."
         ]
